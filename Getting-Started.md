@@ -11,3 +11,16 @@ Welcome to the MORCC project! Follow these steps to get started with building yo
 1. Clone the repository from GitHub:
    ```sh
    git clone https://github.com/Revenger/MORCC.git
+
+2. Print the core components:
+
+* Central Mounting Block
+* Chassis Frame
+* Wheels and Axles
+
+3. Assemble the components following the Build Instructions.
+
+## Next Steps
+* Learn more about the Design and Architecture.
+* Dive into the Components to understand each part.
+* Join the Community to collaborate with others.
