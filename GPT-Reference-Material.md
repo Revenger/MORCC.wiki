@@ -18,7 +18,65 @@ To build and focus on your 3D printable modular open-source RC car project, ther
 
 Setting up a GitHub wiki for your MORCC project is a great idea to organize and share your project's documentation. Here are some types of pages you should initially set up to create a comprehensive and user-friendly wiki:
 
-# Initial Wiki Structure
+## Setting up a GitHub Wiki
+
+Setting up a GitHub wiki for your MORCC project is a great idea to organize and share your project's documentation. Here are some types of pages you should initially set up to create a comprehensive and user-friendly wiki:
+
+### Initial Wiki Structure
+
+1. **Home Page**
+   - **Purpose:** An overview of the project, its goals, and a brief introduction.
+   - **Content:** Project description, objectives, key features, and a link to the contents page.
+
+2. **Contents Page**
+   - **Purpose:** A table of contents to navigate through the wiki.
+   - **Content:** Links to all the main pages in the wiki for easy access.
+
+3. **Getting Started**
+   - **Purpose:** Guide for new users on how to get involved and start using the project.
+   - **Content:** Steps to set up the project, prerequisites, installation instructions, and initial setup.
+
+4. **Project Overview**
+   - **Purpose:** Detailed description of the project.
+   - **Content:** Background, inspiration, project scope, and high-level design.
+
+5. **Design and Architecture**
+   - **Purpose:** Detailed technical information about the project's design and architecture.
+   - **Content:** Information about the central mounting block, chassis design, modularity principles, and scalability.
+
+6. **Components**
+   - **Purpose:** Detailed documentation of each core component of the RC car.
+   - **Content:**
+     - **Central Mounting Block:** Design details, CAD files, mounting points.
+     - **Chassis Frame:** Design details, CAD files, mounting points.
+     - **Wheels and Axles:** Design details, CAD files.
+     - **Steering Mechanism:** Design details, CAD files, servo integration.
+     - **Powertrain:** Motor mount, drivetrain, gear system.
+     - **Electronics:** Wiring diagrams, components list, and setup instructions.
+
+7. **Build Instructions**
+   - **Purpose:** Step-by-step guides to build the RC car.
+   - **Content:** Detailed assembly instructions for each component, including images and diagrams.
+
+8. **Prototyping and Testing**
+   - **Purpose:** Document the prototyping and testing process.
+   - **Content:** Prototyping stages, test results, adjustments, and lessons learned.
+
+9. **Contributing**
+   - **Purpose:** Guidelines for contributing to the project.
+   - **Content:** How to contribute, coding standards, submitting issues and pull requests, and collaboration guidelines.
+
+10. **FAQ and Troubleshooting**
+    - **Purpose:** Address common questions and issues.
+    - **Content:** Frequently asked questions, common problems, and solutions.
+
+11. **Community and Collaboration**
+    - **Purpose:** Information on how to join and participate in the project community.
+    - **Content:** Links to forums, social media, mailing lists, and ways to get in touch.
+
+12. **Resources**
+    - **Purpose:** Additional resources and references.
+    - **Content:** Links to tutorials, related projects, useful tools, and libraries.
 
 ## Home Page
 
