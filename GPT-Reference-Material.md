@@ -192,4 +192,4 @@ Once you have a basic working prototype, you can iterate and refine the design. 
 
 Starting simple and focusing on functionality over form will help you build momentum and make tangible progress. Good luck with your MORCC project!
 
----
+...
