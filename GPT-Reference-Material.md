@@ -78,36 +78,6 @@ Setting up a GitHub wiki for your MORCC project is a great idea to organize and 
     - **Purpose:** Additional resources and references.
     - **Content:** Links to tutorials, related projects, useful tools, and libraries.
 
-## Home Page
-
-**Purpose:** An overview of the project, its goals, and a brief introduction.
-
-**Content:** Project description, objectives, key features, and a link to the contents page.
-
-## Contents Page
-
-**Purpose:** A table of contents to navigate through the wiki.
-
-**Content:** Links to all the main pages in the wiki for easy access.
-
-## Getting Started
-
-**Purpose:** Guide for new users on how to get involved and start using the project.
-
-**Content:** Steps to set up the project, prerequisites, installation instructions, and initial setup.
-
-## Project Overview
-
-**Purpose:** Detailed description of the project.
-
-**Content:** Background, inspiration, project scope, and high-level design.
-
-## Design and Architecture
-
-**Purpose:** Detailed technical information about the project's design and architecture.
-
-**Content:** Information about the central mounting block, chassis design, modularity principles, and scalability.
-
 ## Components
 
 **Purpose:** Detailed documentation of each core component of the RC car.
