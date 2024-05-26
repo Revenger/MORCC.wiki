@@ -1,6 +1,9 @@
 # Getting Started
 Welcome to the MORCC project! Follow these steps to get started with building your own modular RC car.
 
+This wiki is used as project informationa nd referance.
+A huge thanks to the ChatGPT 4o model for creating this initial wiki to get us started.
+
 ## Prerequisites
 - 3D Printer
 - Basic RC components (motor, servo, ESC, receiver, battery, transmitter)
