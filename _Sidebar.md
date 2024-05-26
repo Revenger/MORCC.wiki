@@ -31,3 +31,4 @@ Welcome to the MORCC (Modular Open-source RC Car) project! This project aims to 
 - [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 - [Community and Collaboration](Community-and-Collaboration)
 - [Resources](Resources)
+- [ChatGPT Reference Material](GPT-Reference-Material)
