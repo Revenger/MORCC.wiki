@@ -15,9 +15,6 @@ To build and focus on your 3D printable modular open-source RC car project, ther
 
 ...
 
-
-Setting up a GitHub wiki for your MORCC project is a great idea to organize and share your project's documentation. Here are some types of pages you should initially set up to create a comprehensive and user-friendly wiki:
-
 ## Setting up a GitHub Wiki
 
 Setting up a GitHub wiki for your MORCC project is a great idea to organize and share your project's documentation. Here are some types of pages you should initially set up to create a comprehensive and user-friendly wiki:
@@ -78,53 +75,6 @@ Setting up a GitHub wiki for your MORCC project is a great idea to organize and 
     - **Purpose:** Additional resources and references.
     - **Content:** Links to tutorials, related projects, useful tools, and libraries.
 
-## Components
-
-**Purpose:** Detailed documentation of each core component of the RC car.
-
-**Content:**
-- **Central Mounting Block:** Design details, CAD files, mounting points.
-- **Chassis Frame:** Design details, CAD files, mounting points.
-- **Wheels and Axles:** Design details, CAD files.
-- **Steering Mechanism:** Design details, CAD files, servo integration.
-- **Powertrain:** Motor mount, drivetrain, gear system.
-- **Electronics:** Wiring diagrams, components list, and setup instructions.
-
-## Build Instructions
-
-**Purpose:** Step-by-step guides to build the RC car.
-
-**Content:** Detailed assembly instructions for each component, including images and diagrams.
-
-## Prototyping and Testing
-
-**Purpose:** Document the prototyping and testing process.
-
-**Content:** Prototyping stages, test results, adjustments, and lessons learned.
-
-## Contributing
-
-**Purpose:** Guidelines for contributing to the project.
-
-**Content:** How to contribute, coding standards, submitting issues and pull requests, and collaboration guidelines.
-
-## FAQ and Troubleshooting
-
-**Purpose:** Address common questions and issues.
-
-**Content:** Frequently asked questions, common problems, and solutions.
-
-## Community and Collaboration
-
-**Purpose:** Information on how to join and participate in the project community.
-
-**Content:** Links to forums, social media, mailing lists, and ways to get in touch.
-
-## Resources
-
-**Purpose:** Additional resources and references.
-
-**Content:** Links to tutorials, related projects, useful tools, and libraries.
 ### Initial Steps and Recommendations
 1. **Central Mounting Block Design:**
    - This is the most critical component. Start with a basic design that allows mounting on the front, back, and sides.
