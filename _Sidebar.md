@@ -4,7 +4,7 @@ Welcome to the MORCC (Modular Open-source RC Car) project! This project aims to 
 ## Quick Links
 - [Getting Started](Getting-Started)
 - [Project Overview](Project-Overview)
-- [Project Updates](Project Updates)
+- [Project Updates](Project-Updates)
 - [Components](Components)
 - [Build Instructions](Build-Instructions)
 - [Contributing](Contributing)
@@ -18,7 +18,7 @@ Welcome to the MORCC (Modular Open-source RC Car) project! This project aims to 
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Project Overview](Project-Overview)
-- [Project Updates](Project Updates)
+- [Project Updates](Project-Updates)
 - [Design and Architecture](Design-and-Architecture)
 - [Components](Components)
   - [Central Mounting Block](Components/Central-Mounting-Block)
