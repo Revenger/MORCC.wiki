@@ -194,7 +194,7 @@ Starting simple and focusing on functionality over form will help you build mome
 
 ...
 
-# Project Updates
+# Project Updates - GTP example
 
 Welcome to the MORCC Project Updates page! Here you will find monthly updates on our progress, new features, and important announcements. Stay tuned for the latest developments in the MORCC project.
 
