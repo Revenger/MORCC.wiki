@@ -9,7 +9,7 @@ Sorry for the lack of progress on the last year, strted this github last year at
 I hope to change that by the end of 2024 and with this May update think of this as a initial step in that direction.
 I cant promise anything as I am still working out the best way to actually start but hope to have more updates over the rest oif the year.
 
-Changes this month:
+**Changes this month:**
 - Asked ChatGPT a lot of questions about direction to head with this especially as a single person for now until others are more interested.
 - Created this wiki with the help with ChatGPT
 - Moved updates here for a bigger and more documentation style listing.
