@@ -193,3 +193,61 @@ Once you have a basic working prototype, you can iterate and refine the design. 
 Starting simple and focusing on functionality over form will help you build momentum and make tangible progress. Good luck with your MORCC project!
 
 ...
+
+# Project Updates
+
+Welcome to the MORCC Project Updates page! Here you will find monthly updates on our progress, new features, and important announcements. Stay tuned for the latest developments in the MORCC project.
+
+## Monthly Updates
+
+### January 2024
+- **Update 1: Initial Prototype Completed**
+  - The basic central mounting block has been designed and printed.
+  - A simple chassis frame has been built and attached to the central block.
+  - Basic wheels and axles have been created and tested.
+  - Initial steering mechanism using a servo has been implemented.
+
+### February 2024
+- **Update 2: Powertrain and Electronics Integration**
+  - Motor mount and basic powertrain installed.
+  - Electronics, including the motor, ESC, receiver, and battery, have been integrated.
+  - Successful initial test runs and adjustments made to improve performance.
+
+### March 2024
+- **Update 3: Enhanced Design and Community Engagement**
+  - Improved the design of the chassis frame for better stability.
+  - Started engaging with the community on social media and forums.
+  - Documented initial build instructions with images and diagrams.
+
+### April 2024
+- **Update 4: Advanced Features and Testing**
+  - Introduced new features such as advanced suspension and lighting.
+  - Conducted extensive testing and gathered feedback from early adopters.
+  - Made adjustments based on feedback to enhance durability and functionality.
+
+### May 2024
+- **Update 5: Collaboration and Contributions**
+  - Opened the project for contributions from the community.
+  - Added guidelines for contributing, coding standards, and submitting pull requests.
+  - Started collaborating with enthusiasts and experts to refine the design.
+
+## Future Updates
+- **June 2024:**
+  - Focus on improving the aesthetics and user interface.
+  - Plan for a detailed tutorial series to help new users get started.
+  - Continue to gather and implement feedback from the community.
+
+- **July 2024:**
+  - Aim to launch a crowdfunding campaign to support the project.
+  - Expand the scope of the project to include new features and accessories.
+  - Organize community events and competitions to showcase MORCC builds.
+
+## Sidebar
+
+- [January 2024](#january-2024)
+- [February 2024](#february-2024)
+- [March 2024](#march-2024)
+- [April 2024](#april-2024)
+- [May 2024](#may-2024)
+- [June 2024](#future-updates)
+- [July 2024](#future-updates)
