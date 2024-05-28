@@ -21,12 +21,6 @@ Changes this month:
 - This update logs will probably be irregular so check commits once it gets started.
 - Updates will move to it's own file as the project grows.
 
-## Sidebar
-
-- [January 2024](#january-2024)
-- [February 2024](#february-2024)
-- [March 2024](#march-2024)
-- [April 2024](#april-2024)
+## Updates
 - [May 2024](#may-2024)
-- [June 2024](#future-updates)
-- [July 2024](#future-updates)
+- [July 2023](#july-2023)
