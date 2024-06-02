@@ -4,6 +4,10 @@ Welcome to the MORCC Project Updates page!
 Here you will find the update changelog on our progress, new features, and important announcements.
 Stay tuned for the latest developments in the MORCC project.
 
+### June 2024
+* I have designed a Core to this project.
+* Wiki is started to get filled with info.
+
 ### May 2024
 Sorry for the lack of progress on the last year, strted this github last year at the very first thought of this project so getting other things in place in my life projects and general wellbeing has stopped me from actually starting on this project.
 I hope to change that by the end of 2024 and with this May update think of this as a initial step in that direction.
