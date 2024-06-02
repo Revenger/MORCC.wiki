@@ -26,5 +26,6 @@ I cant promise anything as I am still working out the best way to actually start
 - Updates will move to it's own file as the project grows.
 
 ## Updates
+- [June 2024](#june-2024)
 - [May 2024](#may-2024)
 - [July 2023](#july-2023)
