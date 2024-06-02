@@ -1,4 +1,6 @@
-###Central-Mounting-Block
+This page will showcase the components.
+
+### Central Mounting Block
 
 We have a core now
 
